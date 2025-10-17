@@ -1,0 +1,80 @@
+.bg-background{
+    background-image: url(background1.jpg);
+    background-size: cover;
+    background-position: center;
+    
+  }
+
+  .btn-orange {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #F28F3B;
+    --bs-btn-border-color: #F28F3B;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #FFD5C2;
+    --bs-btn-hover-border-color: #FFD5C2;
+    --bs-btn-focus-shadow-rgb: 49, 132, 253;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #F28F3B;
+    --bs-btn-active-border-color: #F28F3B;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: #C8553D;
+    --bs-btn-disabled-border-color: #C8553D;
+  }
+
+  .navbar-orange {
+    --bs-navbar-color: rgba(255, 255, 255, 0.55);
+    --bs-navbar-hover-color: rgba(255, 255, 255, 0.75);
+    --bs-navbar-disabled-color: rgba(255, 255, 255, 0.25);
+    --bs-navbar-active-color: #fff;
+    --bs-navbar-brand-color: #fff;
+    --bs-navbar-brand-hover-color: #fff;
+    --bs-navbar-toggler-border-color: #F28F3B;
+    --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  }
+
+  .bg-orange {
+    --bs-bg-opacity: 1;
+    background-color: #FFAB85;
+  }
+
+
+  .navbar-brand {
+    font-size: 2.75em; 
+  }
+
+.navbar-nav .nav-link {
+  font-size: 1.4em; 
+}
+
+.dropdown-menu .dropdown-item {
+  font-size: 1.4em; 
+}
+
+body {
+  font-family: 'Lekton', sans-serif;
+}
+
+.navbar-brand, .navbar-nav .nav-link, .dropdown-menu .dropdown-item {
+  font-family: 'Lekton', sans-serif;
+}
+
+
+.btn-outline-orange {
+  --bs-btn-color: #F28F3B;
+  --bs-btn-border-color: #F28F3B;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #F28F3B;
+  --bs-btn-hover-border-color: #F28F3B;
+  --bs-btn-focus-shadow-rgb: 13, 110, 253;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #F28F3B;
+  --bs-btn-active-border-color: #F28F3B;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #F28F3B;
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: #F28F3B;
+  --bs-gradient: none;
+}
+
+
